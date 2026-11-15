@@ -1,0 +1,324 @@
+{
+  "tested_utc": "2026-11-15T18:47:58.623Z",
+  "node": "v24.13.0",
+  "playwright": "1.58.2",
+  "chromium": "145.0.7632.6",
+  "isolation": "Rootless Docker; network=none (interfaces checked); container UID 0 maps to unprivileged host user; capabilities dropped; no-new-privileges; read-only input; Chromium internal sandbox disabled inside this outer boundary. Every page request fulfilled/aborted locally.",
+  "test_scope": "Synthetic component-level regression tests, not end-to-end router exploitation",
+  "collection_utc": "2026-11-15T18:20:58.702631+00:00",
+  "tests": [
+    {
+      "cve": "CVE-2012-6708",
+      "description": "Selector string misinterpreted as HTML",
+      "variant": "router",
+      "jquery_version": "1.8.3",
+      "observed": true,
+      "marker": 12345,
+      "error": null,
+      "requests": [
+        {
+          "url": "http://component.invalid/",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        },
+        {
+          "url": "http://component.invalid/jquery.js",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        },
+        {
+          "url": "http://component.invalid/missing-marker.png",
+          "action": "fulfilled-from-memory",
+          "status": 404
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2015-9251",
+      "description": "Cross-origin Ajax auto-executes JavaScript without dataType",
+      "variant": "router",
+      "jquery_version": "1.8.3",
+      "observed": true,
+      "marker": "ajax-marker",
+      "requests": [
+        {
+          "url": "http://component.invalid/",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        },
+        {
+          "url": "http://component.invalid/jquery.js",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        },
+        {
+          "url": "https://fixture.invalid/fixture-script",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2019-11358",
+      "description": "Deep extend pollutes Object.prototype",
+      "variant": "router",
+      "jquery_version": "1.8.3",
+      "observed": true,
+      "inherited": "prototype-marker",
+      "cleaned": true,
+      "requests": [
+        {
+          "url": "http://component.invalid/",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        },
+        {
+          "url": "http://component.invalid/jquery.js",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2020-11023",
+      "description": "Option wrapping turns inert markup into active event handler",
+      "variant": "router",
+      "jquery_version": "1.8.3",
+      "observed": false,
+      "nativeMarker": "",
+      "jqueryMarker": "",
+      "requests": [
+        {
+          "url": "http://component.invalid/",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        },
+        {
+          "url": "http://component.invalid/jquery.js",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2020-7656",
+      "description": "load with selector fails to strip whitespace script closing tag",
+      "variant": "router",
+      "jquery_version": "1.8.3",
+      "observed": true,
+      "marker": "load-marker",
+      "requests": [
+        {
+          "url": "http://component.invalid/",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        },
+        {
+          "url": "http://component.invalid/jquery.js",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        },
+        {
+          "url": "http://component.invalid/fixture-fragment",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2012-6708",
+      "description": "Selector string misinterpreted as HTML",
+      "variant": "control",
+      "jquery_version": "3.5.1",
+      "observed": false,
+      "marker": "",
+      "error": null,
+      "requests": [
+        {
+          "url": "http://component.invalid/",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        },
+        {
+          "url": "http://component.invalid/jquery.js",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2015-9251",
+      "description": "Cross-origin Ajax auto-executes JavaScript without dataType",
+      "variant": "control",
+      "jquery_version": "3.5.1",
+      "observed": false,
+      "marker": "",
+      "requests": [
+        {
+          "url": "http://component.invalid/",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        },
+        {
+          "url": "http://component.invalid/jquery.js",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        },
+        {
+          "url": "https://fixture.invalid/fixture-script",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2019-11358",
+      "description": "Deep extend pollutes Object.prototype",
+      "variant": "control",
+      "jquery_version": "3.5.1",
+      "observed": false,
+      "inherited": null,
+      "cleaned": true,
+      "requests": [
+        {
+          "url": "http://component.invalid/",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        },
+        {
+          "url": "http://component.invalid/jquery.js",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2020-11023",
+      "description": "Option wrapping turns inert markup into active event handler",
+      "variant": "control",
+      "jquery_version": "3.5.1",
+      "observed": false,
+      "nativeMarker": "",
+      "jqueryMarker": "",
+      "requests": [
+        {
+          "url": "http://component.invalid/",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        },
+        {
+          "url": "http://component.invalid/jquery.js",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2020-7656",
+      "description": "load with selector fails to strip whitespace script closing tag",
+      "variant": "control",
+      "jquery_version": "3.5.1",
+      "observed": false,
+      "marker": "",
+      "requests": [
+        {
+          "url": "http://component.invalid/",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        },
+        {
+          "url": "http://component.invalid/jquery.js",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        },
+        {
+          "url": "http://component.invalid/fixture-fragment",
+          "action": "fulfilled-from-memory",
+          "status": 200
+        }
+      ]
+    }
+  ],
+  "moment_duration_profile": [
+    {
+      "variant": "router",
+      "length": 1000,
+      "exit_status": 0,
+      "timeout": false,
+      "sample": {
+        "version": "2.10.6",
+        "ms": 2.394818
+      }
+    },
+    {
+      "variant": "router",
+      "length": 2000,
+      "exit_status": 0,
+      "timeout": false,
+      "sample": {
+        "version": "2.10.6",
+        "ms": 8.071217
+      }
+    },
+    {
+      "variant": "router",
+      "length": 4000,
+      "exit_status": 0,
+      "timeout": false,
+      "sample": {
+        "version": "2.10.6",
+        "ms": 29.445792
+      }
+    },
+    {
+      "variant": "router",
+      "length": 8000,
+      "exit_status": 0,
+      "timeout": false,
+      "sample": {
+        "version": "2.10.6",
+        "ms": 115.579081
+      }
+    },
+    {
+      "variant": "control",
+      "length": 1000,
+      "exit_status": 0,
+      "timeout": false,
+      "sample": {
+        "version": "2.29.4",
+        "ms": 0.044834
+      }
+    },
+    {
+      "variant": "control",
+      "length": 2000,
+      "exit_status": 0,
+      "timeout": false,
+      "sample": {
+        "version": "2.29.4",
+        "ms": 0.048025
+      }
+    },
+    {
+      "variant": "control",
+      "length": 4000,
+      "exit_status": 0,
+      "timeout": false,
+      "sample": {
+        "version": "2.29.4",
+        "ms": 0.052774
+      }
+    },
+    {
+      "variant": "control",
+      "length": 8000,
+      "exit_status": 0,
+      "timeout": false,
+      "sample": {
+        "version": "2.29.4",
+        "ms": 0.072537
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+node_modules/
+results/
+offline-results/
+offline-results-v2/
+offline-results-v3/
+live-results/
+npm-debug.log*
+.DS_Store

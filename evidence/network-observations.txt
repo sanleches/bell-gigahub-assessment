@@ -1,0 +1,36 @@
+Giga Hub 2.0 network observations
+UTC: 2026-11-15T18:56:18.521115+00:00
+Source: owner LAN host 192.168.2.189
+Method: one TCP connect per port, 2-second timeout; HTTP HEAD; TLS handshake. No scanning, flooding, or authentication.
+
+PORT RESULTS
+22/tcp no response within 2s (TimeoutError)
+23/tcp no response within 2s (TimeoutError)
+80/tcp open
+443/tcp open
+445/tcp open
+631/tcp no response within 2s (TimeoutError)
+7547/tcp no response within 2s (TimeoutError)
+8080/tcp no response within 2s (TimeoutError)
+8443/tcp no response within 2s (TimeoutError)
+
+HTTP RESPONSE HEADERS (GET /)
+HTTP/1.1 200 OK
+Content-Type: text/html
+ETag: "1799723809"
+Last-Modified: Mon, 17 Aug 2026 15:26:34 GMT
+Content-Length: 4920
+X-XSS-Protection: 1; mode=block
+X-Frame-Options: DENY
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+X-Content-Type-Options: nosniff
+Accept-Ranges: bytes
+Date: Sun, 15 Nov 2026 18:56:41 GMT
+Server: HTTP Server
+Note: HEAD / returned 405 from this firmware; GET was used for header evidence.
+
+TLS CERTIFICATE (issuer/subject/validity only)
+subject=CN=localhost, O=Sagemcom, C=US
+issuer=CN=localhost, O=Sagemcom, C=US
+notBefore=Aug 17 15:06:53 2026 GMT
+notAfter=Aug 16 15:06:53 2028 GMT

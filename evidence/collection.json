@@ -1,0 +1,129 @@
+{
+  "collected_utc": "2026-11-15T18:20:58.702631+00:00",
+  "method": "fixed-path unauthenticated GET, no redirects/proxy",
+  "assets": [
+    {
+      "url": "http://192.168.2.1/js/thirdParty/jquery-1.8.3.min.js",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/javascript",
+        "Content-Length": "93637",
+        "X-Frame-Options": "DENY",
+        "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload",
+        "X-Content-Type-Options": "nosniff",
+        "Server": "HTTP Server"
+      },
+      "file": "jquery-router.js",
+      "bytes": 93637,
+      "sha256": "ba6eda7945ab8d7e57b34cc5a3dd292fa2e4c60a5ced79236ecf1a9e0f0c2d32",
+      "normalized_sha256": "61c6caebd23921741fb5ffe6603f16634fca9840c2bf56ac8201e9264d6daccf",
+      "reference": {
+        "url": "https://code.jquery.com/jquery-1.8.3.min.js",
+        "status": 200,
+        "headers": {
+          "Content-Length": "93636",
+          "Server": "nginx",
+          "Content-Type": "application/javascript; charset=utf-8"
+        }
+      },
+      "upstream_sha256": "61c6caebd23921741fb5ffe6603f16634fca9840c2bf56ac8201e9264d6daccf",
+      "upstream_normalized_sha256": "61c6caebd23921741fb5ffe6603f16634fca9840c2bf56ac8201e9264d6daccf",
+      "equal_after_crlf_normalization_and_outer_strip": true
+    },
+    {
+      "url": "http://192.168.2.1/js/thirdParty/pikaday/moment.js",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/javascript",
+        "Content-Length": "107603",
+        "X-Frame-Options": "DENY",
+        "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload",
+        "X-Content-Type-Options": "nosniff",
+        "Server": "HTTP Server"
+      },
+      "file": "moment-router.js",
+      "bytes": 107603,
+      "sha256": "3eea8fb6de333f256df357fb32b008255108f6f6076c26d119c370e2a3aea2a0",
+      "normalized_sha256": "330b77f348bc97849800b9f3af7d1fe52fb6e145525ad494149d7a202c0c3cbf",
+      "reference": {
+        "url": "https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.10.6/moment.js",
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/javascript; charset=utf-8",
+          "X-Content-Type-Options": "nosniff",
+          "Strict-Transport-Security": "max-age=15780000",
+          "Server": "cloudflare"
+        }
+      },
+      "upstream_sha256": "330b77f348bc97849800b9f3af7d1fe52fb6e145525ad494149d7a202c0c3cbf",
+      "upstream_normalized_sha256": "330b77f348bc97849800b9f3af7d1fe52fb6e145525ad494149d7a202c0c3cbf",
+      "equal_after_crlf_normalization_and_outer_strip": true
+    },
+    {
+      "url": "https://code.jquery.com/jquery-3.5.1.min.js",
+      "status": 200,
+      "headers": {
+        "Content-Length": "89476",
+        "Server": "nginx",
+        "Content-Type": "application/javascript; charset=utf-8"
+      },
+      "file": "jquery-control.js",
+      "bytes": 89476,
+      "sha256": "f7f6a5894f1d19ddad6fa392b2ece2c5e578cbf7da4ea805b6885eb6985b6e3d"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.4/moment.js",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/javascript; charset=utf-8",
+        "X-Content-Type-Options": "nosniff",
+        "Strict-Transport-Security": "max-age=15780000",
+        "Server": "cloudflare"
+      },
+      "file": "moment-control.js",
+      "bytes": 174604,
+      "sha256": "c33f09a4e1230f3075be8d2a94081108d52f62d3c30b9a238941fe80790267c6"
+    }
+  ],
+  "router_index": {
+    "url": "http://192.168.2.1/",
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/html",
+      "Content-Length": "4920",
+      "X-Frame-Options": "DENY",
+      "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload",
+      "X-Content-Type-Options": "nosniff",
+      "Server": "HTTP Server"
+    },
+    "script_sources": [
+      "/js/thirdParty/jquery-1.8.3.min.js?_v=9.0.0-alpha2",
+      "/gui/js/jquery-utils.js?_v=9.0.0-alpha2",
+      "/gui/js/gui-core.js?_v=9.0.0-alpha2",
+      "/gui/js/gui-api.js?_v=9.0.0-alpha2",
+      "/js/thirdParty/modernizr.custom.js?_v=9.0.0-alpha2",
+      "/js/thirdParty/yepnope.1.5.4-min.js?_v=9.0.0-alpha2",
+      "/js/thirdParty/cssua.js?_v=9.0.0-alpha2",
+      "/js/thirdParty/raphael.js?_v=9.0.0-alpha2",
+      "/js/thirdParty/circle-progress.js?_v=9.0.0-alpha2",
+      "/js/thirdParty/noUiSlider/nouislider.min.js?_v=9.0.0-alpha2",
+      "/js/thirdParty/noUiSlider/wNumb.min.js?_v=9.0.0-alpha2",
+      "/js/thirdParty/jquery.nouislider.min.js?_v=9.0.0-alpha2",
+      "/js/thirdParty/jquery.sortElements.js?_v=9.0.0-alpha2",
+      "/js/thirdParty/jquery.csv-0.71.min.js?_v=9.0.0-alpha2",
+      "/js/thirdParty/attrchange.js?_v=9.0.0-alpha2",
+      "/js/thirdParty/sha512.js?_v=7.3.28",
+      "/js/thirdParty/dust-full-3.0.1.min.js?_v=9.0.0-alpha2",
+      "/js/thirdParty/dust-helpers-1.7.4.min.js?_v=9.0.0-alpha2",
+      "/js/thirdParty/IPSubnetCalculator.js?_v=9.0.0-alpha2",
+      "/js/thirdParty/pikaday/moment.js?_v=9.0.0-alpha2",
+      "/js/thirdParty/pikaday/pikaday.js?_v=9.0.0-alpha2",
+      "/js/thirdParty/pikaday/plugins/pikaday.jquery.js?_v=9.0.0-alpha2",
+      "/system-csp-production.js?_v=9.0.0-alpha2",
+      "/common-bundle.js?_v=9.0.0-alpha2",
+      "/main-bundle.js?_v=9.0.0-alpha2"
+    ],
+    "sha256": "aca2328a382e2f1b7a61d43da2d9d1c3dda0ae1e49f493ce77c610cf3ccce55b",
+    "note": "Raw index HTML deliberately not retained"
+  }
+}

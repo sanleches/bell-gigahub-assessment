@@ -1,0 +1,137 @@
+{
+  "output": "/output/run",
+  "tests": [
+    {
+      "cve": "CVE-2012-6708",
+      "variant": "router",
+      "observed": true
+    },
+    {
+      "cve": "CVE-2015-9251",
+      "variant": "router",
+      "observed": true
+    },
+    {
+      "cve": "CVE-2019-11358",
+      "variant": "router",
+      "observed": true
+    },
+    {
+      "cve": "CVE-2020-11023",
+      "variant": "router",
+      "observed": false
+    },
+    {
+      "cve": "CVE-2020-7656",
+      "variant": "router",
+      "observed": true
+    },
+    {
+      "cve": "CVE-2012-6708",
+      "variant": "control",
+      "observed": false
+    },
+    {
+      "cve": "CVE-2015-9251",
+      "variant": "control",
+      "observed": false
+    },
+    {
+      "cve": "CVE-2019-11358",
+      "variant": "control",
+      "observed": false
+    },
+    {
+      "cve": "CVE-2020-11023",
+      "variant": "control",
+      "observed": false
+    },
+    {
+      "cve": "CVE-2020-7656",
+      "variant": "control",
+      "observed": false
+    }
+  ],
+  "moment_duration_profile": [
+    {
+      "variant": "router",
+      "length": 1000,
+      "exit_status": 0,
+      "timeout": false,
+      "sample": {
+        "version": "2.10.6",
+        "ms": 2.394818
+      }
+    },
+    {
+      "variant": "router",
+      "length": 2000,
+      "exit_status": 0,
+      "timeout": false,
+      "sample": {
+        "version": "2.10.6",
+        "ms": 8.071217
+      }
+    },
+    {
+      "variant": "router",
+      "length": 4000,
+      "exit_status": 0,
+      "timeout": false,
+      "sample": {
+        "version": "2.10.6",
+        "ms": 29.445792
+      }
+    },
+    {
+      "variant": "router",
+      "length": 8000,
+      "exit_status": 0,
+      "timeout": false,
+      "sample": {
+        "version": "2.10.6",
+        "ms": 115.579081
+      }
+    },
+    {
+      "variant": "control",
+      "length": 1000,
+      "exit_status": 0,
+      "timeout": false,
+      "sample": {
+        "version": "2.29.4",
+        "ms": 0.044834
+      }
+    },
+    {
+      "variant": "control",
+      "length": 2000,
+      "exit_status": 0,
+      "timeout": false,
+      "sample": {
+        "version": "2.29.4",
+        "ms": 0.048025
+      }
+    },
+    {
+      "variant": "control",
+      "length": 4000,
+      "exit_status": 0,
+      "timeout": false,
+      "sample": {
+        "version": "2.29.4",
+        "ms": 0.052774
+      }
+    },
+    {
+      "variant": "control",
+      "length": 8000,
+      "exit_status": 0,
+      "timeout": false,
+      "sample": {
+        "version": "2.29.4",
+        "ms": 0.072537
+      }
+    }
+  ]
+}

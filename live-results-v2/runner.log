@@ -1,0 +1,77 @@
+{
+  "tested_utc": "2026-11-15T18:51:37.953Z",
+  "chromium": "145.0.7632.6",
+  "scope": "One fixed LAN router, fresh guest contexts, two URL input candidates plus baseline; not a comprehensive penetration test",
+  "boundary": "Rootless Docker, default network for LAN access, all browser requests restricted to fixed router origin and read-only methods; no OS-level network=none in this live phase",
+  "cases": [
+    {
+      "id": "baseline",
+      "navigation_url": "http://192.168.2.1/",
+      "requests_allowed": 74,
+      "requests_blocked": 1,
+      "rpc_method_counts": {
+        "logIn": 1,
+        "getValue": 51,
+        "subscribeForNotification": 31,
+        "getEvents": 3,
+        "setValue": 1
+      },
+      "blocked_method_counts": {
+        "setValue": 1
+      },
+      "page_error_count": 0,
+      "http_status": 200,
+      "ui_startup_completed": false,
+      "marker_executed": false,
+      "jquery_version": "1.8.3",
+      "init_screen_present": true,
+      "interpretation": "Inconclusive: UI initialization not confirmed"
+    },
+    {
+      "id": "controller-query",
+      "navigation_url": "http://192.168.2.1/?c=element%5Battribute%3D'%3Cimg%20src%3D%22%2Fbell-marker-missing.png%22%20onerror%3D%22window.__bellLiveMarker%3D12345%22%3E'%5D",
+      "requests_allowed": 76,
+      "requests_blocked": 1,
+      "rpc_method_counts": {
+        "logIn": 1,
+        "getValue": 51,
+        "subscribeForNotification": 31,
+        "getEvents": 5,
+        "setValue": 1
+      },
+      "blocked_method_counts": {
+        "setValue": 1
+      },
+      "page_error_count": 0,
+      "http_status": 200,
+      "ui_startup_completed": false,
+      "marker_executed": false,
+      "jquery_version": "1.8.3",
+      "init_screen_present": true,
+      "interpretation": "Inconclusive: UI initialization not confirmed"
+    },
+    {
+      "id": "fragment",
+      "navigation_url": "http://192.168.2.1/#element[attribute='%3Cimg%20src%3D%22%2Fbell-marker-missing.png%22%20onerror%3D%22window.__bellLiveMarker%3D12345%22%3E']",
+      "requests_allowed": 74,
+      "requests_blocked": 1,
+      "rpc_method_counts": {
+        "logIn": 1,
+        "getValue": 51,
+        "subscribeForNotification": 31,
+        "getEvents": 3,
+        "setValue": 1
+      },
+      "blocked_method_counts": {
+        "setValue": 1
+      },
+      "page_error_count": 0,
+      "http_status": 200,
+      "ui_startup_completed": false,
+      "marker_executed": false,
+      "jquery_version": "1.8.3",
+      "init_screen_present": true,
+      "interpretation": "Inconclusive: UI initialization not confirmed"
+    }
+  ]
+}
