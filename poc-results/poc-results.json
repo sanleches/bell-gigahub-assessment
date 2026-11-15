@@ -1,0 +1,22 @@
+[
+  {
+    "variant": "router",
+    "jquery": "1.8.3",
+    "poc1": "executed",
+    "poc2": "executed",
+    "poc3": "executed",
+    "inherited": "polluted",
+    "page_errors": [
+      "console:error: Failed to load resource: net::ERR_FAILED"
+    ]
+  },
+  {
+    "variant": "control",
+    "jquery": "3.5.1",
+    "poc1": null,
+    "poc2": null,
+    "poc3": null,
+    "inherited": null,
+    "page_errors": []
+  }
+]

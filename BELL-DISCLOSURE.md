@@ -429,6 +429,18 @@ Observed RPC traffic per case included 51 `getValue` calls, 31 `subscribeForNoti
 
 The full collection record, including response headers and upstream comparison URLs, is `evidence/collection.json`.
 
+### 6.9 Component-level proof of concept
+
+The harness tests each behaviour in isolation. To make the risk concrete for a reader, a second artefact (`poc/poc.html`, rendered by `poc/run-poc.cjs`) loads the router's exact jQuery bytes into a realistic router-UI-shaped page and runs the three payload classes shown above, each labelled with its CVE. The same page is then rendered with the patched jQuery 3.5.1 control so the contrast is visible in one image.
+
+These screenshots are generated from the router's own library bytes. They are **not** screenshots of the live router UI, and the page banner says so.
+
+![Component PoC — router-served jQuery 1.8.3](poc-results/poc-router.png)
+
+![Component PoC — patched jQuery 3.5.1 control](poc-results/poc-control.png)
+
+The fourth reproduced behaviour, CVE-2020-7656, is sensitive to the transport used on this page and is therefore demonstrated in the `verify-components.cjs` harness rather than duplicated here; it appears in the result matrix above.
+
 ---
 
 ## 7. Risk context for the device owner
@@ -560,6 +572,8 @@ LIVE_NAME="live-results-$(date -u +%Y%m%dT%H%M%SZ)" python3 run-live.py
 | `collect.py` | Fixed-path, unauthenticated asset collector |
 | `verify-components.cjs` | Offline browser regression harness |
 | `run-offline.py` | Rootless, network-disabled runner |
+| `poc/poc.html` | Component-level PoC page (router bytes vs patched control) |
+| `poc/run-poc.cjs` | PoC screenshot runner |
 | `live-readonly.cjs` | Bounded live URL probe with RPC allowlist |
 | `run-live.py` | Rootless live runner |
 | `evidence/collection.json` | Asset hashes, headers, upstream comparisons |
@@ -570,6 +584,7 @@ LIVE_NAME="live-results-$(date -u +%Y%m%dT%H%M%SZ)" python3 run-live.py
 | `evidence/advisories/` | MITRE CVE JSON records used in this report |
 | `evidence/static/` | Downloaded router application bundles reviewed for sinks |
 | `offline-results-v4/run/` | Final offline results, screenshots, and PDF |
+| `poc-results/` | Component PoC screenshots and results |
 | `live-results-v2/run/` | Final bounded live probe results |
 
 ### E. Limitations

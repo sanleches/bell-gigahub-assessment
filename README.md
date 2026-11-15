@@ -54,6 +54,8 @@ The live harness uses a fresh guest session, allows only read/subscription RPC m
 | `collect.py` | Fixed-path unauthenticated asset collector |
 | `verify-components.cjs` | Offline component regression harness |
 | `run-offline.py` | Rootless, network-disabled offline runner |
+| `poc/poc.html` | Component-level PoC page |
+| `poc/run-poc.cjs` | PoC screenshot runner |
 | `live-readonly.cjs` | Bounded live URL probe with RPC allowlist |
 | `run-live.py` | Rootless live runner |
 | `evidence/` | Router-served assets, controls, advisories, headers, hashes |
