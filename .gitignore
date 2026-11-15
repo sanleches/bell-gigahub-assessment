@@ -6,3 +6,4 @@ offline-results-v3/
 live-results/
 npm-debug.log*
 .DS_Store
+dist/
