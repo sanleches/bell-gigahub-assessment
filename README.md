@@ -65,7 +65,3 @@ The live harness uses a fresh guest session, allows only read/subscription RPC m
 ## Evidence integrity
 
 `SHA256SUMS` records hashes for the report, evidence, and result files. The exact router-served jQuery and Moment.js hashes, and their upstream comparisons, are in `evidence/collection.json`.
-
-## Safety
-
-No credentials, MAC addresses, device serial numbers, customer data, or private keys are included. The router's WAN exposure, forwarding/UPnP/DMZ settings, and administrator configuration were not audited. The live harness deliberately blocks write RPCs, so its live result is negative but inconclusive.
